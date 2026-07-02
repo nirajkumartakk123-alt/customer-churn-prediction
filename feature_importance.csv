@@ -1,0 +1,30 @@
+Feature,Coefficient,Abs_Importance,Direction
+MonthlyCharges,-0.8637713533779915,0.8637713533779915,Decreases Churn
+InternetService_Fiber optic,0.810138192751023,0.810138192751023,Increases Churn
+tenure,-0.8016824757284021,0.8016824757284021,Decreases Churn
+Contract_Two year,-0.5794083120234397,0.5794083120234397,Decreases Churn
+Contract_One year,-0.28398328109869675,0.28398328109869675,Decreases Churn
+StreamingMovies_Yes,0.2768364388347344,0.2768364388347344,Increases Churn
+StreamingTV_Yes,0.27659261771328747,0.27659261771328747,Increases Churn
+MultipleLines_Yes,0.23146056760518846,0.23146056760518846,Increases Churn
+PaymentMethod_Electronic check,0.1817523531161203,0.1817523531161203,Increases Churn
+PaperlessBilling_Yes,0.18085304937707278,0.18085304937707278,Increases Churn
+OnlineSecurity_Yes,-0.1134903516991028,0.1134903516991028,Decreases Churn
+Dependents_Yes,-0.10805522210270807,0.10805522210270807,Decreases Churn
+InternetService_No,-0.09135382630089924,0.09135382630089924,Decreases Churn
+DeviceProtection_No internet service,-0.09135382630089924,0.09135382630089924,Decreases Churn
+StreamingMovies_No internet service,-0.09135382630089924,0.09135382630089924,Decreases Churn
+StreamingTV_No internet service,-0.09135382630089924,0.09135382630089924,Decreases Churn
+OnlineBackup_No internet service,-0.09135382630089924,0.09135382630089924,Decreases Churn
+TechSupport_No internet service,-0.09135382630089924,0.09135382630089924,Decreases Churn
+OnlineSecurity_No internet service,-0.09135382630089924,0.09135382630089924,Decreases Churn
+TechSupport_Yes,-0.08958937753615466,0.08958937753615466,Decreases Churn
+DeviceProtection_Yes,0.0675313749925076,0.0675313749925076,Increases Churn
+SeniorCitizen,0.053140918922480476,0.053140918922480476,Increases Churn
+PaymentMethod_Mailed check,0.046457430553343775,0.046457430553343775,Increases Churn
+PhoneService_Yes,0.01651339396897157,0.01651339396897157,Increases Churn
+MultipleLines_No phone service,-0.01651339396897157,0.01651339396897157,Decreases Churn
+PaymentMethod_Credit card (automatic),-0.01418599752700134,0.01418599752700134,Decreases Churn
+gender_Male,0.012281645263021777,0.012281645263021777,Increases Churn
+Partner_Yes,0.010911741013378334,0.010911741013378334,Increases Churn
+OnlineBackup_Yes,0.0052536546184315785,0.0052536546184315785,Increases Churn
